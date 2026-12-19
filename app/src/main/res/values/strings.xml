@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Exam Lock</string>
+    <string name="tagline">Secure exam app</string>
+    <string name="scan_title">Scan the exam QR code</string>
+    <string name="scan_sub">Point your camera at the QR code shown by your teacher.</string>
+    <string name="scan_footer">No sign-in needed  ·  Secure exam mode</string>
+    <string name="torch">Light</string>
+    <string name="err_not_exam_qr">This is not an Exam Lock exam QR code</string>
+    <string name="err_camera">The camera could not be started</string>
+    <string name="perm_title">Camera access needed</string>
+    <string name="perm_msg">Exam Lock uses the camera only to scan the exam QR code.</string>
+    <string name="perm_btn">Allow camera</string>
+
+    <string name="connecting">Connecting to your exam…</string>
+    <string name="err_offline_title">Can\'t reach the exam</string>
+    <string name="err_offline_msg">Check your internet connection and try again.</string>
+    <string name="retry">Try again</string>
+    <string name="leave">Leave</string>
+    <string name="err_blocked">This page is not allowed during the exam.</string>
+    <string name="msg_locked_back">The exam screen is locked.</string>
+    <string name="chip_locked">🔒  Screen locked</string>
+    <string name="chip_unlocked">🔓  Screen unlocked by your teacher</string>
+    <string name="leave_title">Leave the exam?</string>
+    <string name="leave_msg">Your answers are saved. Scan the exam QR code again to continue.</string>
+    <string name="leave_yes">Leave</string>
+    <string name="leave_no">Stay</string>
+</resources>
